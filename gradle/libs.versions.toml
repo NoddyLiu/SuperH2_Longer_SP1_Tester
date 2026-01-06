@@ -1,0 +1,42 @@
+[versions]
+agp = "8.5.0"
+kotlin = "1.9.22"
+coreKtx = "1.13.1"
+junit = "4.13.2"
+junitVersion = "1.1.5"
+espressoCore = "3.5.1"
+appcompat = "1.6.1"
+material = "1.12.0"
+commonsLang3 = "3.20.0"
+fastJson = "1.2.9"
+easyPermissions = "3.0.0"
+basePopup = "3.2.1"
+pbkdf2 = "1.1.4"
+kotlinxCoroutines = "1.7.3"
+
+[libraries]
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+# 字符串处理库
+apache-commons = { group = "org.apache.commons", name = "commons-lang3", version.ref = "commonsLang3" }
+# fastjson库
+alibaba-fastjson = { group = "com.alibaba", name = "fastjson", version.ref = "fastJson" }
+kotlin-reflect = { group = "org.jetbrains.kotlin", name = "kotlin-reflect", version.ref = "kotlin" }
+# 权限请求库
+easypermissions = { group = "pub.devrel", name = "easypermissions", version.ref = "easyPermissions" }
+# 弹出框库
+basepopup = { group = "io.github.razerdp", name = "BasePopup", version.ref = "basePopup" }
+# 加密库
+pbkdf2 = { group = "de.rtner", name = "PBKDF2", version.ref = "pbkdf2" }
+# 协程库
+kotlinx-coroutines-core = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-core", version.ref = "kotlinxCoroutines" }
+kotlinx-coroutines-android = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "kotlinxCoroutines" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+

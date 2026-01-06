@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">SuperH2_Longer_SP1_Tester</string>
+
+
+    <!--提示-->
+    <string name="prompt">提示</string>
+    <string name="prompt_permission_write_external_storage">保存参数设置需要打开外部存储读写权限</string>
+</resources>

@@ -1,0 +1,147 @@
+<resources>
+
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:textSize">@dimen/textSize_default</item>
+        <item name="android:dropDownListViewStyle">@style/XSpinnerStyle</item>
+    </style>
+
+    <!--通用按钮-->
+    <style name="ButtonStyle">
+        <item name="android:layout_width">100dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:padding">@dimen/padding_btn</item>
+        <item name="android:background">@color/default_color_top</item>
+        <item name="android:typeface">monospace</item>
+        <item name="android:textSize">@dimen/textSize_default</item>
+    </style>
+
+    <!--主页面按钮-->
+    <style name="ButtonStyle_MainPage">
+        <item name="android:layout_width">150dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:padding">@dimen/padding_btn</item>
+        <item name="android:background">@drawable/shape_mainpage_button</item>
+        <item name="android:typeface">monospace</item>
+        <item name="android:textSize">@dimen/textSize_default</item>
+        <item name="android:textColor">@drawable/selector_btn_textcolor</item>
+    </style>
+
+    <!--翻页按钮-->
+    <style name="ButtonStyle_Page" parent="@style/ButtonStyle">
+        <item name="android:layout_width">@dimen/width_btn_large</item>
+        <item name="android:layout_height">@dimen/height_btn_extra_small</item>
+        <item name="android:padding">@dimen/padding_btn</item>
+        <item name="android:textSize">@dimen/textSize_default_small</item>
+        <item name="android:background">@drawable/selector_maintenance_button</item>
+    </style>
+
+    <!--参数按钮-->
+    <style name="ButtonStyle_Params" parent="@style/ButtonStyle_Page">
+        <item name="android:layout_width">100dp</item>
+    </style>
+
+    <!--TextView-->
+    <style name="TextViewStyle_Params_Title">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:paddingTop">@dimen/margin_layout</item>
+        <item name="android:paddingBottom">@dimen/margin_layout</item>
+        <item name="android:paddingLeft">@dimen/margin_layout</item>
+        <item name="android:layout_gravity">left</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/textSize_default</item>
+    </style>
+    <style name="TextViewStyle_Params_Item">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:paddingTop">5dp</item>
+        <item name="android:paddingBottom">5dp</item>
+        <item name="android:layout_gravity">left</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/textSize_default_small</item>
+    </style>
+    <style name="TextViewStyle_Params_Unit">
+        <item name="android:layout_width">@dimen/width_params_unit</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:background">@drawable/shape_stroke_border_params_grey</item>
+        <item name="android:textSize">@dimen/textSize_default_small</item>
+        <item name="android:padding">8dp</item>
+    </style>
+    <style name="TextViewStyle_Under_Img">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">@dimen/textSize_default_small</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+    <!--EditText-->
+    <style name="EditTextStyle_Params_Value">
+        <item name="android:layout_width">@dimen/width_params_value</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:inputType">number</item>
+        <item name="android:digits">0123456789.-</item>
+        <item name="android:imeOptions">actionDone</item>
+        <item name="android:backgroundTint">@android:color/transparent</item>
+        <item name="android:textCursorDrawable">@drawable/shape_edittext_bg</item>
+        <item name="android:textSize">@dimen/textSize_default_small</item>
+        <item name="android:paddingLeft">10dp</item>
+    </style>
+    <style name="EditTextStyle_Params_Value_Large">
+        <item name="android:layout_width">@dimen/width_params_value_large</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:imeOptions">actionDone</item>
+        <item name="android:backgroundTint">@android:color/transparent</item>
+        <item name="android:textCursorDrawable">@drawable/shape_edittext_bg</item>
+        <item name="android:textSize">@dimen/textSize_default_small</item>
+        <item name="android:paddingLeft">10dp</item>
+    </style>
+    <style name="EditTextStyle_Text">
+        <item name="android:layout_width">@dimen/width_et_text</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/black</item>
+        <item name="android:inputType">text</item>
+        <item name="android:imeOptions">actionDone</item>
+        <item name="android:backgroundTint">@android:color/transparent</item>
+        <item name="android:textCursorDrawable">@drawable/shape_edittext_bg</item>
+        <item name="android:textSize">@dimen/textSize_default_small</item>
+        <item name="android:paddingLeft">10dp</item>
+    </style>
+    <style name="EditTextStyle_Params_Value_Extra_Large" parent="EditTextStyle_Params_Value_Large">
+        <item name="android:layout_width">@dimen/width_params_value_extra_large</item>
+    </style>
+
+    <!--RadioButton-->
+    <style name="RadioButtonStyle_Params">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:buttonTint">@color/default_color_top</item>
+        <item name="android:textSize">@dimen/textSize_default_small</item>
+    </style>
+
+    <!--参数块-->
+    <style name="LayoutStyle_Params">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:paddingBottom">@dimen/margin_layout</item>
+        <item name="android:background">@drawable/layer_stroke_border_params_same_group</item>
+        <item name="android:orientation">vertical</item>
+    </style>
+
+    <style name="XSpinnerStyle" parent="android:Widget.ListView.DropDown">
+        <!-- 分隔线颜色 -->
+        <item name="android:divider">#000000</item>
+        <item name="android:dividerHeight">1dp</item>
+    </style>
+</resources>

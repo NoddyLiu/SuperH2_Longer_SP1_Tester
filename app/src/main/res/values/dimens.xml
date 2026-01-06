@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--高度-->
+    <dimen name="height_main_title">60dp</dimen>
+    <dimen name="height_image_logo">45dp</dimen>
+    <dimen name="height_view_exit">@dimen/height_main_title</dimen>
+    <dimen name="height_btn_extra_small">45dp</dimen>
+    <dimen name="height_btn_default">100dp</dimen>
+    <dimen name="height_btn_large">125dp</dimen>
+    <dimen name="height_popup_default">300dp</dimen>
+    <dimen name="height_popup_btn">80dp</dimen>
+    <dimen name="height_popup_line">1dp</dimen>
+    <dimen name="height_params_btn_group">58dp</dimen>
+    <dimen name="height_spinner">32dp</dimen>
+    <dimen name="height_cardview_interaction">120dp</dimen>
+    <!--宽度-->
+    <dimen name="width_image_logo">55dp</dimen>
+    <dimen name="width_view_exit">100dp</dimen>
+    <dimen name="width_btn_extra_small">80dp</dimen>
+    <dimen name="width_btn_default">100dp</dimen>
+    <dimen name="width_btn_large">125dp</dimen>
+    <dimen name="width_popup_default">450dp</dimen>
+    <dimen name="width_params_value">100dp</dimen>
+    <dimen name="width_params_value_large">300dp</dimen>
+    <dimen name="width_params_value_extra_large">500dp</dimen>
+    <dimen name="width_params_unit">70dp</dimen>
+    <dimen name="width_spinner">150dp</dimen>
+    <dimen name="width_et_text">400dp</dimen>
+    <!--权重-->
+    <item  name="weight_grid_seq" format="float" type="dimen">0.5</item>
+    <item  name="weight_grid_template_tip" format="float" type="dimen">0.6</item>
+    <item  name="weight_grid_tip_use_count" format="float" type="dimen">0.9</item>
+    <item  name="weight_grid_source_template_index" format="float" type="dimen">0.6</item>
+    <item  name="weight_grid_source_consumable" format="float" type="dimen">0.9</item>
+    <item  name="weight_grid_source_hole_Index" format="float" type="dimen">1</item>
+    <item  name="weight_grid_target_template_index" format="float" type="dimen">0.6</item>
+    <item  name="weight_grid_target_consumable" format="float" type="dimen">0.9</item>
+    <item  name="weight_grid_target_hole_Index" format="float" type="dimen">1.5</item>
+    <item  name="weight_grid_volume_each" format="float" type="dimen">0.8</item>
+    <item  name="weight_grid_take_tip" format="float" type="dimen">0.6</item>
+    <item  name="weight_grid_release_tip" format="float" type="dimen">0.6</item>
+    <!--字体大小-->
+    <dimen name="textSize_default">24sp</dimen>
+    <dimen name="textSize_extra_small">16sp</dimen>
+    <dimen name="textSize_default_small">20sp</dimen>
+    <dimen name="textSize_default_large">30sp</dimen>
+    <dimen name="textSize_main_title">36sp</dimen>
+    <dimen name="textSize_popup_default">28sp</dimen>
+    <!--border-->
+    <dimen name="border_grid_cell">1dp</dimen>
+    <!--padding-->
+    <dimen name="padding_btn">5dp</dimen>
+    <dimen name="padding_popup">15dp</dimen>
+    <dimen name="padding_layout">10dp</dimen>
+    <dimen name="padding_bottom">40dp</dimen>
+    <dimen name="padding_spinner">5dp</dimen>
+    <dimen name="padding_et">16dp</dimen>
+    <!--margin-->
+    <dimen name="marginBottom_popup">20dp</dimen>
+    <dimen name="margin_layout">10dp</dimen>
+    <dimen name="marginLeft_param_same_group">10dp</dimen>
+    <dimen name="marginLeft_param_diff_group">30dp</dimen>
+    <dimen name="marginTop_param_diff_group">10dp</dimen>
+    <dimen name="marginBottom_param_diff_group">20dp</dimen>
+    <dimen name="marginTop_program_layout">50dp</dimen>
+    <dimen name="marginBottom_program_layout">50dp</dimen>
+
+
+</resources>
