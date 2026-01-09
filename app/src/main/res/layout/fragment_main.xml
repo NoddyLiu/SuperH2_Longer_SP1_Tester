@@ -6,5 +6,513 @@
         android:layout_height="match_parent"
         tools:context=".FragmentMain">
 
+    <!-- 左上角退出区域 -->
+    <View
+            android:id="@+id/view_exit"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_gravity="start|top" />
 
+    <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+        <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:layout_marginBottom="50dp">
+
+            <!-- 状态显示区域 -->
+            <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="12dp">
+
+                <TextView
+                        android:id="@+id/tv_status"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:text="状态:  就绪"
+                        android:textSize="16sp"
+                        android:padding="8dp"
+                        android:background="#E0E0E0" />
+
+                <TextView
+                        android:id="@+id/tv_position"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:text="位置:  --"
+                        android:textSize="16sp"
+                        android:padding="8dp"
+                        android:layout_marginStart="8dp"
+                        android:background="#E0E0E0" />
+            </LinearLayout>
+
+            <!-- 日志显示区域 -->
+            <ScrollView
+                    android:layout_width="match_parent"
+                    android:layout_height="100dp"
+                    android:layout_marginBottom="12dp"
+                    android:background="#F5F5F5">
+
+                <TextView
+                        android:id="@+id/tv_log"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:padding="8dp"
+                        android:textSize="12sp"
+                        android:text="日志输出..." />
+            </ScrollView>
+
+            <!-- ==================== 初始化区域 ==================== -->
+            <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="初始化"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginBottom="4dp" />
+
+            <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                <Spinner
+                        android:id="@+id/spinner_init_type"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="48dp"
+                        android:entries="@array/init_types" />
+
+                <EditText
+                        android:id="@+id/et_init_param"
+                        android:layout_width="80dp"
+                        android:layout_height="48dp"
+                        android:hint="参数"
+                        android:text="1"
+                        android:inputType="number"
+                        android:gravity="center"
+                        android:layout_marginStart="8dp" />
+
+                <Button
+                        android:id="@+id/btn_init"
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:text="执行"
+                        android:layout_marginStart="8dp" />
+
+                <Button
+                        android:id="@+id/btn_query_version"
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:text="查版本"
+                        android:layout_marginStart="8dp" />
+            </LinearLayout>
+
+            <!-- ==================== 阀门控制区域 ==================== -->
+            <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="阀门控制"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginBottom="4dp" />
+
+            <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                <Button
+                        android:id="@+id/btn_valve_in"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="48dp"
+                        android:text="进(I)" />
+
+                <Button
+                        android:id="@+id/btn_valve_out"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="48dp"
+                        android:text="出(O)"
+                        android:layout_marginStart="4dp" />
+
+                <Button
+                        android:id="@+id/btn_valve_bypass"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="48dp"
+                        android:text="旁路(B)"
+                        android:layout_marginStart="4dp" />
+
+                <Button
+                        android:id="@+id/btn_valve_extra"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="48dp"
+                        android:text="扩展(E)"
+                        android:layout_marginStart="4dp" />
+            </LinearLayout>
+
+            <!-- ==================== 活塞运动区域 ==================== -->
+            <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="活塞运动"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginBottom="4dp" />
+
+            <!-- 绝对位置移动 -->
+            <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="4dp">
+
+                <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:text="绝对位置:"
+                        android:gravity="center_vertical"
+                        android:textSize="14sp" />
+
+                <EditText
+                        android:id="@+id/et_move_abs"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="48dp"
+                        android:hint="0-6000"
+                        android:text="3000"
+                        android:inputType="number"
+                        android:gravity="center"
+                        android:layout_marginStart="8dp" />
+
+                <Button
+                        android:id="@+id/btn_move_abs"
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:text="移动"
+                        android:layout_marginStart="8dp" />
+
+                <Button
+                        android:id="@+id/btn_query_pos"
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:text="查位置"
+                        android:layout_marginStart="8dp" />
+            </LinearLayout>
+
+            <!-- 抽取/分配 -->
+            <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:text="相对步数:"
+                        android:gravity="center_vertical"
+                        android:textSize="14sp" />
+
+                <EditText
+                        android:id="@+id/et_steps"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="48dp"
+                        android:hint="0-6000"
+                        android:text="300"
+                        android:inputType="number"
+                        android:gravity="center"
+                        android:layout_marginStart="8dp" />
+
+                <Button
+                        android:id="@+id/btn_pull"
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:text="抽取(P)"
+                        android:layout_marginStart="8dp" />
+
+                <Button
+                        android:id="@+id/btn_dispense"
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:text="分配(D)"
+                        android:layout_marginStart="8dp" />
+            </LinearLayout>
+
+            <!-- ==================== 速度控制区域 ==================== -->
+            <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="速度控制"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginBottom="4dp" />
+
+            <!-- 速度档位 -->
+            <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="4dp">
+
+                <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:text="速度档位(S):"
+                        android:gravity="center_vertical"
+                        android:textSize="14sp" />
+
+                <EditText
+                        android:id="@+id/et_speed_table"
+                        android:layout_width="80dp"
+                        android:layout_height="48dp"
+                        android:hint="0-40"
+                        android:text="20"
+                        android:inputType="number"
+                        android:gravity="center"
+                        android:layout_marginStart="8dp" />
+
+                <Button
+                        android:id="@+id/btn_speed_table"
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:text="设置"
+                        android:layout_marginStart="8dp" />
+
+                <Button
+                        android:id="@+id/btn_query_speed"
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:text="查速度"
+                        android:layout_marginStart="8dp" />
+            </LinearLayout>
+
+            <!-- 自定义速度 Hz -->
+            <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:text="运行速度(V):"
+                        android:gravity="center_vertical"
+                        android:textSize="14sp" />
+
+                <EditText
+                        android:id="@+id/et_speed_hz"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="48dp"
+                        android:hint="Hz"
+                        android:text="2000"
+                        android:inputType="number"
+                        android:gravity="center"
+                        android:layout_marginStart="8dp" />
+
+                <Button
+                        android:id="@+id/btn_speed_hz"
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:text="设置Hz"
+                        android:layout_marginStart="8dp" />
+            </LinearLayout>
+
+            <!-- ==================== 斜率/回程 ==================== -->
+            <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="斜率/回程/微步"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginBottom="4dp" />
+
+            <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                <EditText
+                        android:id="@+id/et_slope"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="48dp"
+                        android:hint="斜率1-20"
+                        android:text="10"
+                        android:inputType="number"
+                        android:gravity="center" />
+
+                <Button
+                        android:id="@+id/btn_slope"
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:text="斜率(L)"
+                        android:layout_marginStart="4dp" />
+
+                <EditText
+                        android:id="@+id/et_backlash"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="48dp"
+                        android:hint="回程0-31"
+                        android:text="0"
+                        android:inputType="number"
+                        android:gravity="center"
+                        android:layout_marginStart="8dp" />
+
+                <Button
+                        android:id="@+id/btn_backlash"
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:text="回程(K)"
+                        android:layout_marginStart="4dp" />
+
+                <Spinner
+                        android:id="@+id/spinner_microstep"
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:entries="@array/microstep_modes"
+                        android:layout_marginStart="8dp" />
+
+                <Button
+                        android:id="@+id/btn_microstep"
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:text="微步(N)"
+                        android:layout_marginStart="4dp" />
+            </LinearLayout>
+
+            <!-- ==================== 原始命令 ==================== -->
+            <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="原始命令"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginBottom="4dp" />
+
+            <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                <EditText
+                        android:id="@+id/et_raw_cmd"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="48dp"
+                        android:hint="如:  Z1V2000A6000"
+                        android:inputType="text"
+                        android:gravity="center_vertical" />
+
+                <Button
+                        android:id="@+id/btn_raw_execute"
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:text="执行(+R)"
+                        android:layout_marginStart="8dp" />
+
+                <Button
+                        android:id="@+id/btn_raw_query"
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:text="查询"
+                        android:layout_marginStart="4dp" />
+            </LinearLayout>
+
+            <!-- ==================== 控制按钮区域 ==================== -->
+            <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="执行控制"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:layout_marginTop="12dp"
+                    android:layout_marginBottom="4dp" />
+
+            <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                <Button
+                        android:id="@+id/btn_terminate"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="56dp"
+                        android:text="终止(T)"
+                        android:textSize="16sp"
+                        android:backgroundTint="#F44336" />
+
+                <Button
+                        android:id="@+id/btn_pause"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="56dp"
+                        android:text="暂停(h)"
+                        android:textSize="16sp"
+                        android:layout_marginStart="4dp"
+                        android:backgroundTint="#FF9800" />
+
+                <Button
+                        android:id="@+id/btn_resume"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="56dp"
+                        android:text="恢复(r)"
+                        android:textSize="16sp"
+                        android:layout_marginStart="4dp"
+                        android:backgroundTint="#4CAF50" />
+            </LinearLayout>
+
+            <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="8dp">
+
+                <Button
+                        android:id="@+id/btn_query_status"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="48dp"
+                        android:text="查状态(Q)" />
+
+                <Button
+                        android:id="@+id/btn_query_error"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="48dp"
+                        android:text="查错误(? 16)"
+                        android:layout_marginStart="4dp" />
+
+                <Button
+                        android:id="@+id/btn_demo_workflow"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="48dp"
+                        android:text="演示流程"
+                        android:layout_marginStart="4dp"
+                        android:backgroundTint="#2196F3" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
 </FrameLayout>

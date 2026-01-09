@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="init_types">
+        <item>Z - 标准初始化</item>
+        <item>Y - 向左初始化</item>
+        <item>W - 不改阀位置</item>
+    </string-array>
+
+    <string-array name="microstep_modes">
+        <item>0-整步</item>
+        <item>1-微步</item>
+    </string-array>
+</resources>

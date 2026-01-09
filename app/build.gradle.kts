@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "cn.superh2.longer_sp1_tester"
+    namespace = "cn.superh2.superh2_longer_sp1_tester"
     compileSdk = 36
 
     defaultConfig {
