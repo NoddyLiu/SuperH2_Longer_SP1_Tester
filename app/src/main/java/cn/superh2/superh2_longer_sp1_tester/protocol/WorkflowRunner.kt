@@ -33,8 +33,8 @@ class WorkflowRunner(private val client: Sp1OemClient, private val log: (String)
                     while (System.currentTimeMillis() - start < s.timeoutMs)
                     {
                         val st = client.queryStatusWord()
-                        if (st?.isIdle == true) break
-                        delay(s.pollMs)
+                        if (st?.isIdle == true) break // 设备空闲才退出
+                        delay(s.pollMs) // 否则继续轮询
                     }
                 }
 

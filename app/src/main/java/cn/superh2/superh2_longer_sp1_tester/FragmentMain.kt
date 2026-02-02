@@ -449,25 +449,25 @@ class FragmentMain : FragmentBase<FragmentMainBinding>(FragmentMainBinding::infl
                 val steps = workflow {
                     // 初始化
                     initZ(1)
-                    valveOut()
-                    moveAbs(6000)
-                    executeNow("初始化+阀出+移至6000")
-
-                    awaitIdle()
-                    ensureNoError("moveAbs后检查")
+//                    valveOut()
+//                    moveAbs(3000)
+//                    executeNow("初始化+阀出+移至3000")
+//
+//                    awaitIdle()
+//                    ensureNoError("moveAbs后检查")
 
                     // 吸吐测试
-                    valveOut()
-                    pull(300)
                     valveIn()
-                    dispense(300)
-                    executeNow("吸吐测试")
+                    pull(1000)
+                    valveOut()
+                    dispense(1000)
+                    executeNow("吸喷液")
 
                     awaitIdle()
                     ensureNoError("吸吐后检查")
 
                     // 回到起始位置
-                    valveOut()
+//                    valveOut()
                     moveAbs(0)
                     executeNow("回到起始位置")
 

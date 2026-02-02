@@ -6,13 +6,13 @@ import androidx.appcompat.app.AppCompatActivity
 import android.os.Bundle
 import android.util.Log
 import androidx.lifecycle.lifecycleScope
-import cn.superh2.incubator.protocol.TtySConfig
-import cn.superh2.incubator.protocol.TtySTransport
 import cn.superh2.superh2_longer_sp1_tester.protocol.Sp1OemClient
 import cn.superh2.superh2_longer_sp1_tester.protocol.WorkflowRunner
 import cn.superh2.superh2_longer_sp1_tester.utils.LogHelper
 import cn.superh2.superh2_longer_sp1_tester.utils.ViewUtils
 import cn.superh2.superh2_longer_sp1_tester.databinding.ActivityMainBinding
+import cn.superh2.superh2_longer_sp1_tester.protocol.TtySConfig
+import cn.superh2.superh2_longer_sp1_tester.protocol.TtySTransport
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext

@@ -1,4 +1,4 @@
-package cn.superh2.incubator.protocol
+package cn.superh2.superh2_longer_sp1_tester.protocol
 
 import android.util.Log
 import android_serialport_api.Device
